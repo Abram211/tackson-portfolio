@@ -1,0 +1,102 @@
+import checkmark from './assets/checkmark.png'
+
+const Techstack = () => {
+  return (
+    <div className='flex justify-around'>
+      <div className="frontend grid grid-cols-2 gap-10 grid-row-auto border-[2px] border-gray-400 rounded-[12px] w-[45%] ">
+        <h1 className='font-bold text-xl col-span-2 text-center'>Frontend Development</h1>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>HTML</h3>
+                <p className='text-gray-500'>Experience</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>CSS</h3>
+                <p className='text-gray-500'>Experience</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>JS</h3>
+                <p className='text-gray-500'>Basic</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>React</h3>
+                <p className='text-gray-500'>Intermediate</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>Tailwindcss</h3>
+                <p className='text-gray-500'>Intermediate</p>
+            </div>
+        </article>
+      </div>
+
+      <div className="backend grid grid-cols-2  border-[2px] border-gray-400 rounded-[12px] w-[45%] border-dashed">
+        <h1 className='font-bold text-xl col-span-2 text-center'>Backend Development</h1>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>Java</h3>
+                <p className='text-gray-500'>Intermediate</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>Springboot</h3>
+                <p className='text-gray-500'>Basic</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>MySql</h3>
+                <p className='text-gray-500'>Intermediate</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>Postgresql</h3>
+                <p className='text-gray-500'>Basic</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>MongoDB</h3>
+                <p className='text-gray-500'>Basic</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>Git</h3>
+                <p className='text-gray-500'>Intermediate</p>
+            </div>
+        </article>
+        <article className='  '>
+            <img src={checkmark} alt="image" className='w-[18px] h-[18px] justify-center object-contain'/>
+            <div className="">
+                <h3 className='font-bold'>Docker</h3>
+                <p className='text-gray-500'>Basic</p>
+            </div>
+        </article>
+      </div>
+    </div>
+  )
+}
+
+export default Techstack
+ 

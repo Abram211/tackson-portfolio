@@ -1,0 +1,39 @@
+
+const Projects = () => {
+  return (
+    <div className='flex justify-center gap-[8px]'>
+      <div className="card w-[400px] h-[300px] flex flex-col items-center justify-center border-[2px] border-gray-300 rounded-xl">
+        <div className=" w-[80%] h-[200px] border-1 rounded-[8px] ">
+          <img src="" alt="" />
+        </div>
+        <p className='text-2xl '>Project One</p>
+        <div className="links flex gap-[20px]">
+          <button className='bg-black text-white rounded-4xl border-[2px] border-transparent hover:bg-white hover:border-gray-300 hover:text-black hover:cursor-pointer py-[0.3rem] px-[0.8rem] transition-all duration-300'>Github</button>
+          <button className='hover:bg-black hover:text-white rounded-4xl bg-white border-[2px] border-gray-300 text-black hover:border-black hover:cursor-pointer py-[0.3rem] px-[0.8rem] transition-all duration-300'>Live dew</button>
+        </div>
+      </div>
+      <div className="card w-[400px] h-[300px] flex flex-col items-center justify-center border-[2px] border-gray-300 rounded-xl">
+        <div className=" w-[80%] h-[200px] border-1 rounded-[8px] ">
+          <img src="" alt="" />
+        </div>
+        <p className='text-2xl '>Project Two</p>
+        <div className="links flex gap-[20px]">
+          <button className='bg-black text-white rounded-4xl border-[2px] border-transparent hover:bg-white hover:border-gray-300 hover:text-black hover:cursor-pointer py-[0.3rem] px-[0.8rem] transition-all duration-300'>Github</button>
+          <button className='hover:bg-black hover:text-white rounded-4xl bg-white border-[2px] border-gray-300 text-black hover:border-black hover:cursor-pointer py-[0.3rem] px-[0.8rem] transition-all duration-300'>Live dew</button>
+        </div>
+      </div>
+      <div className="card w-[400px] h-[300px] flex flex-col items-center justify-center border-[2px] border-gray-300 rounded-xl">
+        <div className=" w-[80%] h-[200px] border-1 rounded-[8px] ">
+          <img src="" alt="" />
+        </div>
+        <p className='text-2xl '>Project Three</p>
+        <div className="links flex gap-[20px]">
+          <button className='bg-black text-white rounded-4xl border-[2px] border-transparent hover:bg-white hover:border-gray-300 hover:text-black hover:cursor-pointer py-[0.3rem] px-[0.8rem] transition-all duration-300'>Github</button>
+          <button className='hover:bg-black hover:text-white rounded-4xl bg-white border-[2px] border-gray-300 text-black hover:border-black hover:cursor-pointer py-[0.3rem] px-[0.8rem] transition-all duration-300'>Live dew</button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default Projects
