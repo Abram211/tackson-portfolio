@@ -17,10 +17,10 @@ const Home = () => {
           <button className="border-black bg-black text-white border-2 px-5 py-2 rounded-4xl hover:bg-transparent hover:text-black text-sm md:text-xs transition-all duration-300">Contact Info</button>
         </div>
         <div className="social-link flex justify-center items-center gap-4 md:gap-3">
-          <a href="#" className="w-9 h-9 md:w-8 md:h-8 rounded-full flex items-center justify-center bg-white shadow-sm hover:bg-gray-100 transition-colors duration-300">
+          <a href="https://linkedin.com/in/abraham-o-a8193038b" target="_blank" rel="noopener noreferrer" className="w-9 h-9 md:w-8 md:h-8 rounded-full flex items-center justify-center bg-white shadow-sm hover:bg-gray-100 transition-colors duration-300">
             <FaLinkedin className="w-5 h-5 md:w-full md:h-full text-gray-700" />
           </a>
-          <a href="https://github.com/Abram211" className="w-9 h-9 md:w-8 md:h-8 rounded-full flex items-center justify-center bg-white shadow-sm hover:bg-gray-100 transition-colors duration-300">
+          <a href="https://github.com/Abram211" target="_blank" rel="noopener noreferrer" className="w-9 h-9 md:w-8 md:h-8 rounded-full flex items-center justify-center bg-white shadow-sm hover:bg-gray-100 transition-colors duration-300">
             <FaGithub className="w-5 h-5 md:w-full md:h-full text-gray-700" />
           </a>
         </div>
