@@ -1,6 +1,11 @@
 import reactLogo from "./assets/react.svg";
 import checkmark from "./assets/checkmark.png";
 import screenshot1 from "./image/Screenshot 2026-03-14 122820.png";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
 
 const Projects = () => {
   const projects = [
@@ -23,19 +28,35 @@ const Projects = () => {
   const demoClasses = `${buttonBaseClasses} bg-white border-gray-300 text-black hover:bg-black hover:text-white hover:border-black`;
 
   return (
-    <div className="flex flex-col sm:flex-row sm:flex-wrap justify-center gap-2 sm:gap-4 md:gap-2 px-4 sm:px-0">
-      {projects.map((project, index) => (
-        <div key={index} className="card w-full sm:w-[280px] md:w-[400px] h-[280px] sm:h-[300px] md:h-[300px] flex flex-col items-center justify-center border-2 border-gray-300 rounded-xl mb-4 sm:mb-0">
-          <div className="w-[90%] sm:w-[80%] h-[180px] sm:h-[200px] border rounded-lg mb-2 sm:mb-0">
-            <img src={project.image} alt={project.title} className="w-full h-full object-cover rounded-lg" />
-          </div>
-          <p className="text-xl sm:text-2xl mb-2 sm:mb-0">{project.title}</p>
-          <div className="links flex flex-col sm:flex-row gap-3 sm:gap-5 w-full sm:w-auto justify-center">
-            <button className={`${githubClasses} w-full sm:w-auto`}>Github</button>
-            <button className={`${demoClasses} w-full sm:w-auto`}>Live Demo</button>
-          </div>
-        </div>
-      ))}
+    <div className="px-4 sm:px-0 w-[95%] m-auto">
+      <Swiper
+        modules={[Navigation, Pagination]}
+        spaceBetween={24}
+        slidesPerView={1}
+        navigation
+        pagination={{ clickable: true }}
+        breakpoints={{
+          640: { slidesPerView: 1 },
+          768: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 }
+        }}
+        className="py-6"
+      >
+        {projects.map((project, index) => (
+          <SwiperSlide key={index}>
+            <div className="card w-full h-[320px] sm:h-[340px] flex flex-col items-center justify-center border-2 border-gray-300 rounded-xl p-4">
+              <div className="w-full h-[180px] sm:h-[200px] border rounded-lg overflow-hidden mb-4">
+                <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
+              </div>
+              <p className="text-xl sm:text-2xl mb-3 text-center">{project.title}</p>
+              <div className="links flex flex-col sm:flex-row gap-3 sm:gap-5 w-full sm:w-auto justify-center">
+                <button className={`${githubClasses} w-full sm:w-auto`}>Github</button>
+                <button className={`${demoClasses} w-full sm:w-auto`}>Live Demo</button>
+              </div>
+            </div>
+          </SwiperSlide>
+        ))}
+      </Swiper>
     </div>
   );
 };
