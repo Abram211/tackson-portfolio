@@ -1,10 +1,13 @@
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
+import black from "./image/black.png";
 
 const Home = () => {
   return (
     <div className="home flex flex-col md:flex-row justify-center md:justify-around items-center min-h-screen md:h-[90vh] px-4 md:px-0">
-      <div className="image bg-blue-500 w-28 h-28 md:w-70 md:h-70 rounded-full mb-5 md:mb-0"></div>
+      <div className="image bg-blue-500 w-28 h-28 md:w-70 md:h-70 rounded-full mb-5 md:mb-0 flex items-center justify-center overflow-hidden">
+        <img src={black} alt="Profile" />
+      </div>
       <div className="description text-center w-full md:w-150 h-auto md:h-80 m-0 md:m-5 max-w-md md:max-w-none">
         <p className="text-base md:text-lg text-gray-600 mb-1">Hello, I'm</p>
         <h1 className="text-3xl md:text-4xl font-bold mb-1">Tackson</h1>

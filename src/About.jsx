@@ -1,13 +1,14 @@
 import React from "react";
+import blue from "./image/blue.png";
 
 const About = () => {
   return (
     <section className="py-12 px-6 md:px-16">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
         {/* Left Image */}
-        <div className="w-full md:w-1/3">
+        <div className="w-full md:w-1/3 ">
           <img
-            src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39"
+            src={blue}
             alt="Profile"
             className="rounded-2xl w-full h-[300px] object-cover"
           />
