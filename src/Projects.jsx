@@ -1,6 +1,6 @@
-import reactLogo from "./assets/react.svg";
-import checkmark from "./assets/checkmark.png";
-import screenshot1 from "./image/Screenshot 2026-03-14 122820.png";
+import crud from "./image/crud api.png";
+import basicauth from "./image/basic auth.png";
+import springSecurity from "./image/springSecurity.png";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
@@ -11,15 +11,15 @@ const Projects = () => {
   const projects = [
     {
       title: "Project One",
-      image: reactLogo
+      image: crud
     },
     {
       title: "Project Two",
-      image: checkmark
+      image: springSecurity
     },
     {
       title: "Project Three",
-      image: screenshot1
+      image: basicauth
     }
   ];
 
