@@ -9,7 +9,7 @@ const Home = () => {
 
   return (
     <div className="home flex flex-col md:flex-row justify-center md:justify-around items-center min-h-screen md:h-[90vh] px-4 md:px-0">
-      <div className="image bg-blue-500 w-28 h-28 md:w-70 md:h-70 rounded-full mb-5 md:mb-0 flex items-center justify-center overflow-hidden relative">
+      <div className="image w-28 h-28 md:w-70 md:h-70 rounded-full mb-5 md:mb-0 flex items-center justify-center overflow-hidden relative">
         {!imageLoaded && (
           <div className="absolute w-full h-full z-10">
             <Skeleton width="w-full" height="h-full" className="rounded-full" />
