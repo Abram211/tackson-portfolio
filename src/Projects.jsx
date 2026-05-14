@@ -1,5 +1,5 @@
-import crud from "./image/crud api.png";
-import basicauth from "./image/basic auth.png";
+import crud from "./image/spring crud with name.png";
+import basicauth from "./image/spring auth with name.png";
 import springSecurity from "./image/springSecurity.png";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
