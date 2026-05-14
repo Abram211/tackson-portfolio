@@ -13,16 +13,26 @@ const App = () => {
     <div className="app">
       <Navbar />
       <div className="container">
-        <Home />
-        <Title subTitle="Get to know more" title="About Me"/>
-        <About/>
-        <Title subTitle="Explore my" title="Experience"/>
-        <Techstack/>
+        <section id="home">
+          <Home />
+        </section>
+        <section id="about">
+          <Title subTitle="Get to know more" title="About Me"/>
+          <About/>
+        </section>
+        <section id="experience">
+          <Title subTitle="Explore my" title="Experience"/>
+          <Techstack/>
+        </section>
       </div>
-      <Title subTitle="Browsed My Recent" title="Projects"/>
-      <Projects/>
-      <Title subTitle="Get in Touch" title="Contact me"/>
-      <Contact/>
+      <section id="projects">
+        <Title subTitle="Browsed My Recent" title="Projects"/>
+        <Projects/>
+      </section>
+      <section id="contact">
+        <Title subTitle="Get in Touch" title="Contact me"/>
+        <Contact/>
+      </section>
       <Footer/>
       
     </div>

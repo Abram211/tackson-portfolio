@@ -14,10 +14,10 @@ const Navbar = () => {
 
         {/* Desktop Navigation */}
         <ul className='hidden md:flex gap-10'>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>About</li>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Experience</li>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Project</li>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Contact</li>
+          <li><a href="#about" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>About</a></li>
+          <li><a href="#experience" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Experience</a></li>
+          <li><a href="#projects" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Project</a></li>
+          <li><a href="#contact" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Contact</a></li>
         </ul>
 
         {/* Mobile Menu Button */}
@@ -35,10 +35,10 @@ const Navbar = () => {
       {/* Mobile Menu */}
       <div className={`md:hidden absolute top-full left-0 w-full bg-gray-200 shadow-lg transition-all duration-300 ${isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
         <ul className='flex flex-col items-center py-4 space-y-4'>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2' onClick={toggleMenu}>About</li>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2' onClick={toggleMenu}>Experience</li>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2' onClick={toggleMenu}>Project</li>
-          <li className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2' onClick={toggleMenu}>Contact</li>
+          <li><a href="#about" className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2 block' onClick={toggleMenu}>About</a></li>
+          <li><a href="#experience" className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2 block' onClick={toggleMenu}>Experience</a></li>
+          <li><a href="#projects" className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2 block' onClick={toggleMenu}>Project</a></li>
+          <li><a href="#contact" className='cursor-pointer hover:text-blue-600 transition-colors duration-300 py-2 block' onClick={toggleMenu}>Contact</a></li>
         </ul>
       </div>
     </div>
