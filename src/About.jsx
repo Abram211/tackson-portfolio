@@ -1,16 +1,26 @@
-import React from "react";
+import React, { useState } from "react";
 import blue from "./image/blue.png";
+import Skeleton from "./Skeleton";
 
 const About = () => {
+  const [imageLoaded, setImageLoaded] = useState(false);
+
   return (
     <section className="py-12 px-6 md:px-16">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
         {/* Left Image */}
-        <div className="w-full md:w-1/3 ">
+        <div className="w-full md:w-1/3 relative">
+          {!imageLoaded && (
+            <div className="absolute w-full h-[300px] z-10">
+              <Skeleton width="w-full" height="h-[300px]" />
+            </div>
+          )}
           <img
             src={blue}
             alt="Profile"
             className="rounded-2xl w-full h-[300px] object-cover"
+            onLoad={() => setImageLoaded(true)}
+            style={{ display: imageLoaded ? "block" : "none" }}
           />
         </div>
 
