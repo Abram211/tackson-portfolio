@@ -24,6 +24,7 @@ const Navbar = () => {
 
         {/* Desktop Navigation */}
         <ul className='hidden md:flex gap-10'>
+          <li><a href="#home" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Home</a></li>
           <li><a href="#about" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>About</a></li>
           <li><a href="#experience" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Experience</a></li>
           <li><a href="#projects" className='cursor-pointer hover:text-blue-600 transition-colors duration-300'>Project</a></li>

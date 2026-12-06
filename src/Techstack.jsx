@@ -10,7 +10,7 @@ const frontendSkills = [
 
 const backendSkills = [
   { name: "Java", level: "Intermediate" },
-  { name: "Springboot", level: "Basic" },
+  { name: "Springboot", level: "Intermediate" },
   { name: "MySql", level: "Intermediate" },
   { name: "Postgresql", level: "Basic" },
   { name: "MongoDB", level: "Basic" },

@@ -42,7 +42,7 @@ const About = () => {
               <div className="text-xl mb-2">👥</div>
               <h3 className="font-semibold text-lg">Education</h3>
               <p className="text-gray-500 text-sm mt-1">
-                B.Sc. Bachelors Degree 
+                Bachelors Degree in Computer Science
               </p>
             </div>
           </div>
