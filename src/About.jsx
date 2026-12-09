@@ -29,26 +29,26 @@ const About = () => {
           {/* Cards */}
           <div className="flex flex-col sm:flex-row gap-6 mb-6">
             {/* Experience Card */}
-            <div className="flex-1 bg-white rounded-2xl shadow-sm border-2 border-gray-300 p-6 text-center">
+            <div className="theme-surface flex-1 rounded-2xl shadow-sm border-2 p-6 text-center">
               <div className="text-xl mb-2">🏅</div>
               <h3 className="font-semibold text-lg">Experience</h3>
-              <p className="text-gray-500 text-sm mt-1">
+              <p className="theme-muted text-sm mt-1">
                 2+ years <br /> Backend Development
               </p>
             </div>
 
             {/* Education Card */}
-            <div className="flex-1 bg-white rounded-2xl shadow-sm border-2 border-gray-300 p-6 text-center">
+            <div className="theme-surface flex-1 rounded-2xl shadow-sm border-2 p-6 text-center">
               <div className="text-xl mb-2">👥</div>
               <h3 className="font-semibold text-lg">Education</h3>
-              <p className="text-gray-500 text-sm mt-1">
+              <p className="theme-muted text-sm mt-1">
                 Bachelors Degree in Computer Science
               </p>
             </div>
           </div>
 
           {/* Description */}
-          <p className="text-gray-600 leading-relaxed">
+          <p className="theme-muted leading-relaxed">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore
             omnis sapiente hic odio quod voluptates alias nobis excepturi
             perspiciatis natus voluptatem exercitationem voluptas quibusdam

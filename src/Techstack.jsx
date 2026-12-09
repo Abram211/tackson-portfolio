@@ -27,13 +27,13 @@ const SkillItem = ({ name, level }) => (
     />
     <div>
       <h3 className="font-semibold">{name}</h3>
-      <p className="text-sm text-gray-500">{level}</p>
+      <p className="theme-muted text-sm">{level}</p>
     </div>
   </article>
 );
 
 const SkillCard = ({ title, skills }) => (
-  <div className="w-full md:w-[45%] border-[2px] border-gray-300 rounded-xl p-8">
+  <div className="theme-surface w-full md:w-[45%] border-[2px] rounded-xl p-8">
     <h2 className="text-xl font-bold text-center mb-8">{title}</h2>
     <div className="grid grid-cols-2 gap-x-10 gap-y-6">
       {skills.map((skill, index) => (

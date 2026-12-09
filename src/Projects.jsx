@@ -31,8 +31,8 @@ const Projects = () => {
   ];
 
   const buttonBaseClasses = "py-1 px-3 rounded-4xl border-2 transition-all duration-300 cursor-pointer";
-  const githubClasses = `${buttonBaseClasses} bg-black text-white border-transparent hover:bg-white hover:border-gray-300 hover:text-black`;
-  const demoClasses = `${buttonBaseClasses} bg-white border-gray-300 text-black hover:bg-black hover:text-white hover:border-black`;
+  const githubClasses = `${buttonBaseClasses} theme-button`;
+  const demoClasses = `${buttonBaseClasses} theme-button-outline`;
 
   return (
     <div className="px-4 sm:px-0 w-[95%] m-auto">
@@ -51,7 +51,7 @@ const Projects = () => {
       >
         {projects.map((project, index) => (
           <SwiperSlide key={index}>
-            <div className="card w-full h-[320px] sm:h-[340px] flex flex-col items-center justify-center border-2 border-gray-300 rounded-xl p-4">
+            <div className="theme-surface card w-full h-[320px] sm:h-[340px] flex flex-col items-center justify-center border-2 rounded-xl p-4">
               <div className="w-full h-[180px] sm:h-[200px] border rounded-lg overflow-hidden mb-4 relative">
                 {!imageLoadingStates[index] && (
                   <Skeleton width="w-full" height="h-full" />
